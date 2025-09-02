@@ -3,7 +3,7 @@ kind: RepositoryConfig
 ealImapNumber: APM0047183
 build:
   strategy: cirrus-deployment
-  pipeline: langflow-demos
+  pipeline: python-v3.9-micropipenv-container-image
   version: v2
   config:
     cirrus-pipeline-name: langflow-demos
