@@ -4,7 +4,7 @@ ealImapNumber: APM0047183
 build:
   strategy: cirrus-deployment
   pipeline: python-v3.9-micropipenv-container-image
-  version: v2
+  version: v5
   config:
     cirrus-pipeline-name: langflow-demos
     cirrus-project-name: langflow-demos
