@@ -1,3 +1,12 @@
 apiVersion: automation.cio/v1alpha1
 kind: RepositoryConfig
 ealImapNumber: APM0047183
+build:
+  strategy: cirrus-deployment
+  pipeline: langflow-demos
+  version: v2
+  config:
+    cirrus-pipeline-name: langflow-demos
+    cirrus-project-name: langflow-demos
+    cirrus-region: wdc-containers
+    service-port: "7860"
